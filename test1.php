@@ -5,6 +5,7 @@
 
 <script>
 export default {
-  name: "App"
+  name: "App",
+  color: "red"
 }
 </script>
